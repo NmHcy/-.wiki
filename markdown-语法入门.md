@@ -1,4 +1,4 @@
-Welcome to the - wiki! [markdown 语法入门 -- 简书](https://www.jianshu.com/p/0130ad32a08d)
+[markdown 语法入门 -- 简书](https://www.jianshu.com/p/0130ad32a08d)
 #### 标题 : 在井号后加一个空格 (只有六级)
 # 一级标题
 ## 二级标题
