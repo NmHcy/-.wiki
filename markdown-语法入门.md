@@ -40,4 +40,9 @@
 > 我是引用文本
 ### 图片
 ![图片一张](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1528289323072&di=c93080ba207c9eb3ece8e34ded69881e&imgtype=0&src=http%3A%2F%2Fc.hiphotos.baidu.com%2Fzhidao%2Fwh%253D450%252C600%2Fsign%3Dcfcf917a74f082022dc7993b7ecbd7db%2Fb2de9c82d158ccbf0e05c0631ed8bc3eb1354129.jpg)
+### 链接
+[语法入门](https://www.jianshu.com/p/0130ad32a08d)
+### 水平线 三个-或*都可以画出一条水平分割线
+---
+***
 
